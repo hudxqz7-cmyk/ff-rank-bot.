@@ -368,7 +368,8 @@ class MatchView(discord.ui.View):
             f"Vencedores selecionados: {len(self.winners)}.", ephemeral=True
         )
 
-    @discord.ui.user_select(
+    @discord.ui.select(
+    cls=discord.ui.UserSelect,
         placeholder="Selecione os PERDEDORES (até 5)",
         min_values=1, max_values=5, row=1
     )
@@ -378,7 +379,8 @@ class MatchView(discord.ui.View):
             f"Perdedores selecionados: {len(self.losers)}.", ephemeral=True
         )
 
-    @discord.ui.user_select(
+    @discord.ui.select(
+    cls=discord.ui.UserSelect,
         placeholder="Selecione o MVP",
         min_values=1, max_values=1, row=2
     )
