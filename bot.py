@@ -357,7 +357,8 @@ class MatchView(discord.ui.View):
             return False
         return True
 
-    @discord.ui.user_select(
+    @discord.ui.select(
+    cls=discord.ui.UserSelect,
         placeholder="Selecione os VENCEDORES (até 5)",
         min_values=1, max_values=5, row=0
     )
